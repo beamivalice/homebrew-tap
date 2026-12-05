@@ -1,8 +1,8 @@
 class Sushi < Formula
   desc "LLM inference server for Apple Silicon with OpenAI and Anthropic APIs"
   homepage "https://github.com/beamivalice/sushi"
-  url "https://github.com/beamivalice/sushi/releases/download/v1.9.1/sushi-bin-macos-arm64.tar.gz"
-  sha256 "8a4769d01ab019c7123b2ff987fbb41bce3ade6723f06ad1ca9f5811b9253cfc"
+  url "https://github.com/beamivalice/sushi/releases/download/v1.9.2/sushi-bin-macos-arm64.tar.gz"
+  sha256 "7837712cdeef413ff6c2d17bbf8a667651b42b824145029b6e923ebb6a8b1d85"
   license all_of: ["MIT", "Apache-2.0", "BSD-3-Clause"]
 
   livecheck do
